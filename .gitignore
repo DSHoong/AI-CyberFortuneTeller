@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+
+# Build outputs and packaged releases
+build/
+dist/
+*.spec
+*.exe
+*.pkg
+*.zip
+*.7z
+*.rar
+
+# Local diagnostics and temporary unpack folders
+logs/
+_diag_unpack*/
+AI诊断包_*.zip
+portable_ai_cache/
+
+# Bundled local AI runtime/model assets are too large for GitHub
+ai_seed/
+*.gguf
+
+# Android app is intentionally excluded from this PC project repository
+android-app/
+
+# IDE / OS noise
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
